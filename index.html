@@ -173,8 +173,8 @@
       min-height: 0;
       place-items: center;
       border-style: solid;
-      border-width: 1.5px;
-      border-color: #586c43;
+      border-width: 2px;
+      border-color: transparent;
       background:
         radial-gradient(ellipse at 25% 80%, rgba(95, 119, 62, .15), transparent 55%),
         #d4cb97;
@@ -184,10 +184,10 @@
     }
 
     .cell:nth-child(4n) { background-color: #cfc792; }
-    .cell.wall-top { border-top-color: #344a31; }
-    .cell.wall-right { border-right-color: #344a31; }
-    .cell.wall-bottom { border-bottom-color: #344a31; }
-    .cell.wall-left { border-left-color: #344a31; }
+    .cell.wall-top { border-top: 2px ridge #70864b; }
+    .cell.wall-right { border-right: 2px ridge #526d3e; }
+    .cell.wall-bottom { border-bottom: 2px ridge #405b37; }
+    .cell.wall-left { border-left: 2px ridge #627a44; }
 
     .cell.is-start {
       background-color: #c4cf91;
@@ -436,7 +436,7 @@
             <div class="maze" id="maze" role="grid" aria-label="森林迷宮地圖"></div>
           </div>
           <div class="board-footer">
-            <span>🦊 小狐狸的探險</span>
+            <span>🦊 穿過樹叢之間的林間小徑</span>
             <span>找到 ✨ 螢火蟲，再前往 🏕️ 營地</span>
           </div>
         </div>
